@@ -1,0 +1,1 @@
+Mystical Realms Modpack Fixes is original work by Stalking Dragons, released under the MIT License. It patches mods by Better Party, Dangerous NeoForge, Better Villager Animations, Iris and Sodium; those mods keep their own authorship and licences and are never modified. Not affiliated with or endorsed by them.
