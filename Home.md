@@ -50,3 +50,7 @@ Two of them can be switched off in the config; the rest are always on or self-di
 - [Configuration](Configuration) — the four options.
 - [Compatibility](Compatibility) — including the known limitations.
 - [Credits and License](Credits-and-License).
+
+---
+
+Mystical Realms Modpack Fixes is original work by Stalking Dragons, released under the MIT License. It patches mods by Better Party, Dangerous NeoForge, Better Villager Animations, Iris and Sodium; those mods keep their own authorship and licences and are never modified. Not affiliated with or endorsed by them.
