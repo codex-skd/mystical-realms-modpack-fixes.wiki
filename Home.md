@@ -11,7 +11,7 @@ Issues: <https://github.com/codex-skd/mystical-realms-modpack-fixes/issues>
 
 | Minecraft | Loader | Modpack Fixes | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249 | 2.0.0 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.259 | 2.0.1 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 
 NeoForge only, and 1.21.1 only.
 
