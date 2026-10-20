@@ -20,7 +20,7 @@ NeoForge only, and 1.21.1 only.
 | | |
 | --- | --- |
 | Minecraft | 1.21.1 |
-| NeoForge | 21.1.249 or newer |
+| NeoForge | 21.1.259 or newer |
 | Java | 21 |
 | **Required mods** | none |
 | Optional targets | Iris, Sodium, Better Villager Animations, Better Party, Dangerous NeoForge |
