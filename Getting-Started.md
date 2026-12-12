@@ -23,7 +23,7 @@ Install it like any other mod. There is nothing to configure to get it working â
 
 This works because the mod sends **no network packets at all**. It adds nothing to the network surface, so an asymmetric install is coherent and clients without it are unaffected.
 
-The server-relevant patches are the **Nether portal fix**, the **Better Party crash guard**, the **NaN health guard** and the **Dangerous NeoForge boss health fix**. The **Iris/Sodium crash fix** and the **Spanish villager dialogue overlay** need the mod on the client.
+The server-relevant patches are the **Nether portal fix**, the **Better Party crash guard**, the **NaN health guard**, the **Biolith End portal guard** and the **Dangerous NeoForge boss health fix**. The **Iris/Sodium crash fix** and the **Spanish villager dialogue overlay** need the mod on the client.
 
 ## What you are installing
 

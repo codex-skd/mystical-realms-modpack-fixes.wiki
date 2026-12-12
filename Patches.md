@@ -1,8 +1,8 @@
 # Patches
 
-> Applies to Mystical Realms Modpack Fixes 2.0.0 for Minecraft 1.21.1 (NeoForge).
+> Applies to Mystical Realms Modpack Fixes 2.0.5 for Minecraft 1.21.1 (NeoForge).
 
-Eight active patches. Each one is a no-op when its target is not installed.
+Nine active patches. Each one is a no-op when its target is not installed.
 
 ## 1. Iris and Sodium client crash
 
@@ -120,6 +120,14 @@ Every action logs a warning naming the entity by name and UUID.
 **That third point matters:** the translation table is **not included in this mod**. It is read at runtime from `assets/bettervillageranimations/dialogue/es_es.json`, which has to come from a resource pack you install separately — in practice the Mystical Realms translation pack. With no such pack, this patch is a no-op even though everything else is in place.
 
 The table reloads with your resource packs. It logs how many translations it loaded, or a single warning if it could not be read.
+
+## 9. Biolith End portal crash
+
+**Targets:** Biolith (bundled inside Quark), together with a mod that alters the End biome source such as Better End or WorldWeaver. **Server only. Self-disabling.**
+
+**The failure:** entering the End through a portal crashes the (integrated) server with `IllegalStateException: biolith$biomeEntries is null after call to TheEndBiomeSource.biomeStream()`. It happens when another mod changes how the End biome source is built, so Biolith never fills its lazy biome list.
+
+**The fix:** a mixin that runs just before Biolith's own. Only if Biolith's biome list is still missing does it return the plain vanilla End biome and log a single warning; otherwise it does nothing and Biolith keeps working. If Biolith is absent or its internals change, the guard silently does nothing.
 
 ## What It Cannot Fix
 

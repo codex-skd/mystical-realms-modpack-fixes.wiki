@@ -38,7 +38,7 @@ Patches by side:
 | Side | Patches |
 | --- | --- |
 | **Client** | Iris/Sodium crash fix, malformed names, log filter, Nether portals, NaN guard, Spanish villager dialogue |
-| **Server** | Malformed names, log filter, Nether portals, Better Party guard, NaN guard, Dangerous NeoForge boss health |
+| **Server** | Malformed names, log filter, Nether portals, Better Party guard, NaN guard, Biolith End portal guard, Dangerous NeoForge boss health |
 
 ## Multiplayer
 

@@ -45,17 +45,18 @@ The mod's own log messages are **never** filtered, so the filter can never hide 
 
 ## The options that do not exist
 
-Five of the eight patches have **no configuration at all** and cannot be switched off:
+Six of the nine patches have **no configuration at all** and cannot be switched off:
 
 - the Iris and Sodium crash fix
 - the malformed entity name fix
 - the Better Party crash guard
 - the corrupted health and absorption guard
 - the Spanish villager dialogue overlay
+- the Biolith End portal crash guard
 
 The last one is effectively self-disabling: without Better Villager Animations, without `es_es`, or without the translation resource pack, it does nothing.
 
-To disable any of these five you have to remove the mod.
+To disable any of these six you have to remove the mod.
 
 ## One startup caveat
 

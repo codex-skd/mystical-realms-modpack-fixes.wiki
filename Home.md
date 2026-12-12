@@ -11,7 +11,7 @@ Issues: <https://github.com/codex-skd/mystical-realms-modpack-fixes/issues>
 
 | Minecraft | Loader | Modpack Fixes | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.259 | 2.0.1 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 1.21.1 | NeoForge 21.1.259 | 2.0.5 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 
 NeoForge only, and 1.21.1 only.
 
@@ -39,14 +39,14 @@ The other Utility Nexus mods (`utility_nexus_admin`, `utility_nexus_qol`, `utili
 
 ## What it fixes
 
-Eight active patches: an Iris/Sodium client crash, spam from malformed entity names, a configurable log filter, wrong Nether portal returns, a Better Party server crash, corrupted health and absorption values, exponential boss health scaling, and Spanish villager dialogue. Each one is documented in [Patches](Patches).
+Nine active patches: an Iris/Sodium client crash, spam from malformed entity names, a configurable log filter, wrong Nether portal returns, a Better Party server crash, corrupted health and absorption values, exponential boss health scaling, Spanish villager dialogue, and a Biolith End portal crash. Each one is documented in [Patches](Patches).
 
 Two of them can be switched off in the config; the rest are always on or self-disabling. See [Configuration](Configuration).
 
 ## Where to start
 
 - [Getting Started](Getting-Started) — install, and who needs what.
-- [Patches](Patches) — all eight, with the error each one silences.
+- [Patches](Patches) — all nine, with the error each one silences.
 - [Configuration](Configuration) — the four options.
 - [Compatibility](Compatibility) — including the known limitations.
 - [Credits and License](Credits-and-License).
